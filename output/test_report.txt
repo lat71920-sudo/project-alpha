@@ -15,6 +15,6 @@ test_randomized_equivalence_oracle_dict_vs_linear (test_oracle.TestSegmentationO
 Cross-check 500 deterministic random queries against oracle + both lookup strategies. ... ok
 
 ----------------------------------------------------------------------
-Ran 12 tests in 0.597s
+Ran 12 tests in 0.696s
 
 OK
